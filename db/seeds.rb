@@ -8,37 +8,31 @@
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
 
-AirPort.create!([
+Airport.create!([
   {
     code:"MNL",
-    name:"Manila",
-    country:"Philippines"
+    name:"Manila"
   },
   {
     code:"CEB",
     name:"Cebu",
-    country:"Philippines",
     
   },
   {
     code:"TAC",
-    name:"Tacloban",
-    country:"Philippines"
+    name:"Tacloban"
   },
   {
     code:"Dav",
-    name:"Davao",
-    country:"Philippines"
+    name:"Davao"
   },
   {
     code:"ORM",
-    name:"Ormoc",
-    country:"Philippines"
+    name:"Ormoc"
   },
   {
     code:"Pal",
-    name:"Palompon",
-    country:"Philippines"
+    name:"Palompon"
   }
 ])
 puts "Created 6 Airports"

@@ -1,6 +1,6 @@
 require "test_helper"
 
-class AirPortTest < ActiveSupport::TestCase
+class AirportTest < ActiveSupport::TestCase
   # test "the truth" do
   #   assert true
   # end

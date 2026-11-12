@@ -3,9 +3,7 @@
 one:
   code: MyString
   name: MyString
-  country: MyString
 
 two:
   code: MyString
   name: MyString
-  country: MyString
