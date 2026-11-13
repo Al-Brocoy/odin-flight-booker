@@ -34,8 +34,49 @@ flights = [
     arrival_airport: airports["MNL"],
     start_datetime: Time.zone.local(2026, 12, 15, 11, 0),
     duration: 90
+  },
+  {
+    departure_airport: airports["MNL"],
+    arrival_airport: airports["CEB"],
+    start_datetime: Time.zone.local(2026, 12, 16, 7, 15),
+    duration: 90
+  },
+  {
+    departure_airport: airports["CEB"],
+    arrival_airport: airports["TAC"],
+    start_datetime: Time.zone.local(2026, 12, 16, 13, 45),
+    duration: 55
+  },
+  {
+    departure_airport: airports["MNL"],
+    arrival_airport: airports["DAV"],
+    start_datetime: Time.zone.local(2026, 12, 17, 9, 0),
+    duration: 130
+  },
+  {
+    departure_airport: airports["DAV"],
+    arrival_airport: airports["CEB"],
+    start_datetime: Time.zone.local(2026, 12, 17, 15, 30),
+    duration: 75
+  },
+  {
+    departure_airport: airports["CEB"],
+    arrival_airport: airports["MNL"],
+    start_datetime: Time.zone.local(2026, 12, 15, 17, 45),
+    duration: 90
+  },
+  {
+    departure_airport: airports["CEB"],
+    arrival_airport: airports["MNL"],
+    start_datetime: Time.zone.local(2026, 12, 15, 11, 0),
+    duration: 90
+  },
+  {
+    departure_airport: airports["MNL"],
+    arrival_airport: airports["CEB"],
+    start_datetime: Time.zone.local(2026, 12, 16, 7, 15),
+    duration: 90
   }
-  # Add your remaining flights here
 ]
 
 flights.each do |flight|
