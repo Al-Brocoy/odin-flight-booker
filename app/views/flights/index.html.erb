@@ -1,2 +1,33 @@
 <h1>Flights#index</h1>
 <p>Find me in app/views/flights/index.html.erb</p>
+
+<form action="/flights" method="get">
+  <div>
+    <label for="departure_code">Departure Airport</label>
+    <select name="departure_code" id="departure_code">
+      <% @airports.each do |port| %>
+        <option value="<%= port.code %>"><%= port.name %></option>
+      <% end %>
+    </select>
+  </div>
+  <div>
+    <label for="arrival_code">Arrival Airport</label>
+    <select name="arrival_code" id="arrival_code">
+      <% @airports.each do |port| %>
+        <option value="<%= port.code %>"><%= port.name %></option>
+      <% end %>
+    </select>
+  </div>
+  <div>
+    <label for="num_tickets">Number of passengers</label>
+    <input type="number" name="num_tickets" id="num_tickets" min="1" max="4">
+  </div>
+  <div>
+		<label for="date">Select flight date</label>
+		<select name="date" id="date">
+		  <% @available_dates.each do |date| %>
+				<option value="<%= date.iso8601 %>"><%= date.strftime("%b %d, %Y") %></option>	
+			<% end %>
+		</select>							
+  </div>
+</form>
