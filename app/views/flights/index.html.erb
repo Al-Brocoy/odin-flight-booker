@@ -30,4 +30,13 @@
 			<% end %>
 		</select>							
   </div>
+	<input type="submit" value="Search">
 </form>
+
+<h3>Flight result</h3>
+
+<ul>
+	<% @results.each do |flight| %>
+		<li>Departure: <%= flight.departure_airport.name %> Arrival: <%= flight.arrival_airport.name %>, Schedule: <%= flight.start_datetime %></li>
+	<% end %>
+</ul>
