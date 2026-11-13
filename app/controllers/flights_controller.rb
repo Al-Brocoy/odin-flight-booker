@@ -9,4 +9,8 @@ class FlightsController < ApplicationController
 
     @results = Flight.where(arrival_airport:@arr, departure_airport:@dep,start_datetime:@date.all_day) 
   end
+
+  def new 
+
+  end
 end
