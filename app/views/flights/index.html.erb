@@ -40,7 +40,8 @@
       <div>
         <% @results.each do |flight| %>
         <label for="<%= flight.id %>" value="<%= flight.id %>"> <%= flight.arrival_airport.name %> to <%= flight.departure_airport.name %> <%= flight.start_datetime.to_date.strftime("%b %d, %Y") %></label>
-        <input type="radio" name="flight.id" id="flight.id">	
+        <input type="radio" name="flight_id" id="flight.id" value="<%= flight.id %>">
+      
         <% end %>
       </div>
       <input type="submit" value="Book flight">
