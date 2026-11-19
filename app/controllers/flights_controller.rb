@@ -9,6 +9,7 @@ class FlightsController < ApplicationController
       @dep = Airport.find_by(code:params[:departure_code])
       @date = Date.parse(params[:date])
       @results = Flight.where(arrival_airport:@arr, departure_airport:@dep,start_datetime:@date.all_day)  
+      @num_tickets = params[:num_tickets]
     end
   end
 
