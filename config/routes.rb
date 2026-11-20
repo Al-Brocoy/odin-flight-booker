@@ -1,4 +1,7 @@
 Rails.application.routes.draw do
+  get "bookings/show"
+  get "bookings/new"
+  get "bookings/create"
   get "flights/index"
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
@@ -6,6 +9,7 @@ Rails.application.routes.draw do
   # Can be used by load balancers and uptime monitors to verify that the app is live.
   get "up" => "rails/health#show", as: :rails_health_check
   resources :flights, only: [:index, :new]
+  resources :bookings, only: [:show, :create, :new]
   root "flights#index"
 
   # Render dynamic PWA files from app/views/pwa/* (remember to link manifest in application.html.erb)
