@@ -36,7 +36,7 @@
 <h3>Flight result</h3>
 
 <% if( @results) %>
-  <form action="flights/new" method="get">
+  <form action="bookings/new" method="get">
       <div>
         <% @results.each do |flight| %>
           <label for="<%= flight.id %>" value="<%= flight.id %>"> <%= flight.arrival_airport.name %> to <%= flight.departure_airport.name %> <%= flight.start_datetime.to_date.strftime("%b %d, %Y") %></label>
